@@ -1,0 +1,77 @@
+.about-us-page {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #f9f9f9;
+}
+  
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #004c8c;
+    padding: 10px 20px;
+  }
+  
+  .navbar-logo-title {
+    display: flex;
+    align-items: center;
+  }
+  
+  .navbar-logo {
+    height: 50px;
+    margin-right: 10px;
+  }
+  
+  .navbar-title {
+    color: white;
+    font-size: 24px;
+  }
+  
+  .navbar-links {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+  }
+  
+  .navbar-links .nav-link {
+    color: white;
+    text-decoration: none;
+  }
+  
+  .login-button {
+    background-color: #ff5722;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .about-content {
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    margin-top: 20px;
+  }
+  
+  .about-content h1,
+  .about-content h2 {
+    color: #333;
+  }
+  
+  .about-content p {
+    font-size: 18px;
+    line-height: 1.6;
+  }
+  
+  .team-list {
+    list-style: none;
+    padding-left: 20px;
+  }
+  
+  .team-list li {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  
+ 

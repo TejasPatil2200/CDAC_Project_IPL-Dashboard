@@ -1,0 +1,125 @@
+/* Reset margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Header Styles */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    color: white;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 0; /* Remove padding */
+    height: 50px; /* Reduced height of the navbar */
+  }
+  
+  .header-left {
+    display: flex;
+    align-items: center;
+  }
+  
+  .header-title {
+    margin: 0;
+    padding: 10px; /* Reduced padding */
+    font-size: 20px; /* Smaller font size */
+    color: white;
+    text-decoration: none;
+  }
+  
+  .nav-links {
+    display: flex;
+    justify-content: space-around;
+    margin-left: 20px;
+  }
+  
+  .nav-item {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px; /* Reduced margin */
+    font-size: 16px; /* Smaller font size */
+    padding: 8px; /* Reduced padding */
+  }
+  
+  .nav-item:hover {
+    background-color: #444;
+    border-radius: 5px;
+  }
+  
+  .auth-links {
+    display: flex;
+    align-items: center;
+  }
+  
+  .auth-item {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px; /* Reduced margin */
+    padding: 8px; /* Reduced padding */
+  }
+  
+  .auth-item:hover {
+    background-color: #444;
+    border-radius: 5px;
+  }
+  
+  /* Main content styling */
+  .score-table {
+    padding: 20px;
+    background-color: #121212;
+    text-align: center;
+  }
+  
+  .score-table-title {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  .score-table-container {
+    width: 80%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    text-align: left;
+  }
+  
+  .score-table-container th,
+  .score-table-container td {
+    padding: 12px;
+    border: 1px solid #ddd;
+  }
+  
+  .score-table-container th {
+    background-color: #007bff;
+    color: #fff;
+  }
+  
+  .score-table-container tr:hover {
+    background-color: #ff9800;
+  }
+  
+  .team-logo {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+  }
+  
+  .back-link {
+    margin-top: 20px;
+  }
+  
+  .back-link a {
+    font-size: 1rem;
+    color: #007bff;
+    text-decoration: none;
+  }
+  
+  .back-link a:hover {
+    text-decoration: underline;
+  }
+  

@@ -1,0 +1,148 @@
+/* Reset margin and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Header Styles */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  color: white;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 0; /* Remove padding */
+  height: 50px; /* Reduced height of the navbar */
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.header-title {
+  margin: 0;
+  padding: 10px; /* Reduced padding */
+  font-size: 20px; /* Smaller font size */
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: space-around;
+  margin-left: 20px;
+}
+
+.nav-item {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px; /* Reduced margin */
+  font-size: 16px; /* Smaller font size */
+  padding: 8px; /* Reduced padding */
+}
+
+.nav-item:hover {
+  background-color: #444;
+  border-radius: 5px;
+}
+
+.auth-links {
+  display: flex;
+  align-items: center;
+}
+
+.auth-item {
+  color: white;
+  text-decoration: none;
+  margin: 0 8px; /* Reduced margin */
+  padding: 8px; /* Reduced padding */
+}
+
+.auth-item:hover {
+  background-color: #444;
+  border-radius: 5px;
+}
+
+/* Fixtures page styling */
+.fixtures-container {
+  padding: 20px;
+  background-color: #f4f4f4; /* Lighter background for better contrast */
+  color: #333; /* Darker text for better readability */
+  text-align: center;
+}
+
+.fixtures-title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333; /* Dark text color for visibility */
+}
+
+.fixtures-table {
+  width: 80%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.fixtures-table th,
+.fixtures-table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+}
+
+.fixtures-table th {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.fixtures-table tr:hover {
+  background-color: #ff9800;
+}
+
+.fixtures-table td {
+  text-align: center;
+}
+
+.fixtures-table button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.fixtures-table button:hover {
+  background-color: #0056b3;
+}
+
+.fixtures-table td button {
+  cursor: pointer;
+}
+
+/* Style for the "Actions" column button */
+.fixtures-table td button:disabled {
+  background-color: #ddd;
+  cursor: not-allowed;
+}
+
+.back-link {
+  margin-top: 20px;
+}
+
+.back-link a {
+  font-size: 1rem;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.back-link a:hover {
+  text-decoration: underline;
+}
